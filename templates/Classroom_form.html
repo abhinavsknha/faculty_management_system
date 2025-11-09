@@ -1,0 +1,8 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>Add Classroom</h2>
+<form method="post">
+  <label class='small'>Room Number</label><input type='text' name='RoomNumber' required><label class='small'>Capacity</label><input type='number' name='Capacity' required><label class='small'>Building</label><input type='text' name='Building' required><label class='small'>Room Type</label><input type='text' name='RoomType' required><label class='small'>Has Projector (0/1)</label><input type='number' name='HasProjector' required>
+  <div><button type="submit">Save</button></div>
+</form>
+{% endblock %}

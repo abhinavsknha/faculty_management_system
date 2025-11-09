@@ -1,0 +1,8 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>Add Teaches</h2>
+<form method="post">
+  <label class='small'>Faculty</label><select name='FacultyID'>{% for o in options['FacultyID'] %}<option value='{{ o[0] }}'>{{ o[1] }}</option>{% endfor %}</select><label class='small'>Subject</label><select name='SubjectID'>{% for o in options['SubjectID'] %}<option value='{{ o[0] }}'>{{ o[1] }}</option>{% endfor %}</select><label class='small'>Semester</label><input type='number' name='Semester' required><label class='small'>Academic Year</label><input type='number' name='AcademicYear' required><label class='small'>Start Date</label><input type='date' name='StartDate' required><label class='small'>End Date</label><input type='date' name='EndDate' required>
+  <div><button type="submit">Save</button></div>
+</form>
+{% endblock %}

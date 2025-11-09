@@ -1,0 +1,27 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>Reports</h2>
+<div class="card">
+  <h3>Faculty Teaching Load</h3>
+  <a class="badge" href="{{ url_for('report_teaching_load') }}">View</a>
+</div>
+<div class="card">
+  <h3>Attendance Percentage</h3>
+  <form method="get" action="{{ url_for('report_attendance_percent') }}">
+    <input name="student_id" type="number" placeholder="StudentID">
+    <input name="subject_id" type="number" placeholder="SubjectID">
+    <button type="submit">Calculate</button>
+  </form>
+</div>
+<div class="card">
+  <h3>Students Per Course</h3>
+  <a class="badge" href="{{ url_for('report_students_per_course') }}">View</a>
+</div>
+<div class="card">
+  <h3>Faculty Leave History</h3>
+  <form method="get" action="{{ url_for('report_faculty_leave_history') }}">
+    <input name="faculty_id" type="number" placeholder="FacultyID">
+    <button type="submit">View</button>
+  </form>
+</div>
+{% endblock %}

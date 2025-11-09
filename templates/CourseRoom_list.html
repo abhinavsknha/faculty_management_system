@@ -1,0 +1,13 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>Course-Room</h2>
+<div class="actions">
+  <a href="{{ url_for('add_course_room') }}">Add</a>
+</div>
+<table>
+  <thead><tr><th>CourseID</th><th>RoomID</th></tr></thead>
+  <tbody>
+    {% for r in rows %}<tr><td>{{ r.CourseID }}</td><td>{{ r.RoomID }}</td></tr>{% endfor %}
+  </tbody>
+</table>
+{% endblock %}

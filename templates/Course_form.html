@@ -1,0 +1,8 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>Add Course</h2>
+<form method="post">
+  <label class='small'>Course Name</label><input type='text' name='CourseName' required><label class='small'>Credits</label><input type='number' name='Credits' required><label class='small'>Duration (months)</label><input type='number' name='Duration' required><label class='small'>Course Type</label><input type='text' name='CourseType' required><label class='small'>Department</label><select name='DepartmentID'>{% for o in options['DepartmentID'] %}<option value='{{ o[0] }}'>{{ o[1] }}</option>{% endfor %}</select>
+  <div><button type="submit">Save</button></div>
+</form>
+{% endblock %}

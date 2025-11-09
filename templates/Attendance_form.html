@@ -1,0 +1,8 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>Add Attendance</h2>
+<form method="post">
+  <label class='small'>Student</label><select name='StudentID'>{% for o in options['StudentID'] %}<option value='{{ o[0] }}'>{{ o[1] }}</option>{% endfor %}</select><label class='small'>Subject</label><select name='SubjectID'>{% for o in options['SubjectID'] %}<option value='{{ o[0] }}'>{{ o[1] }}</option>{% endfor %}</select><label class='small'>Date</label><input type='date' name='AttendanceDate' required><label class='small'>Status</label><input type='text' name='Status' required><label class='small'>Marked By</label><input type='text' name='MarkedBy' required><label class='small'>Remarks</label><input type='text' name='Remarks' required>
+  <div><button type="submit">Save</button></div>
+</form>
+{% endblock %}

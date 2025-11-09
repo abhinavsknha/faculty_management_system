@@ -1,0 +1,8 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>Add Course-Room</h2>
+<form method="post">
+  <label class='small'>Course</label><select name='CourseID'>{% for o in options['CourseID'] %}<option value='{{ o[0] }}'>{{ o[1] }}</option>{% endfor %}</select><label class='small'>Room</label><select name='RoomID'>{% for o in options['RoomID'] %}<option value='{{ o[0] }}'>{{ o[1] }}</option>{% endfor %}</select>
+  <div><button type="submit">Save</button></div>
+</form>
+{% endblock %}

@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ title or "Faculty Management System" }}</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+<div class="container">
+  <div class="nav">
+    <a href="{{ url_for('index') }}">Home</a>
+    <a href="{{ url_for('departments') }}">Departments</a>
+    <a href="{{ url_for('faculty') }}">Faculty</a>
+    <a href="{{ url_for('courses') }}">Courses</a>
+    <a href="{{ url_for('subjects') }}">Subjects</a>
+    <a href="{{ url_for('classrooms') }}">Classrooms</a>
+    <a href="{{ url_for('students') }}">Students</a>
+    <a href="{{ url_for('enrollments') }}">Enrollments</a>
+    <a href="{{ url_for('teaches') }}">Teaches</a>
+    <a href="{{ url_for('leaves') }}">Leaves</a>
+    <a href="{{ url_for('attendance') }}">Attendance</a>
+    <a href="{{ url_for('reports') }}">Reports</a>
+  </div>
+  <div class="card">
+    {% block content %}{% endblock %}
+  </div>
+  <footer>Faculty Management System • SQLite • Flask</footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,13 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>Faculty Leave Requests</h2>
+<div class="actions">
+  <a href="{{ url_for('add_leave') }}">Add</a>
+</div>
+<table>
+  <thead><tr><th>LeaveID</th><th>FacultyID</th><th>LeaveType</th><th>FromDate</th><th>ToDate</th><th>Reason</th><th>Status</th><th>AppliedOn</th><th>ApprovedBy</th><th>ApprovalDate</th></tr></thead>
+  <tbody>
+    {% for r in rows %}<tr><td>{{ r.LeaveID }}</td><td>{{ r.FacultyID }}</td><td>{{ r.LeaveType }}</td><td>{{ r.FromDate }}</td><td>{{ r.ToDate }}</td><td>{{ r.Reason }}</td><td>{{ r.Status }}</td><td>{{ r.AppliedOn }}</td><td>{{ r.ApprovedBy }}</td><td>{{ r.ApprovalDate }}</td></tr>{% endfor %}
+  </tbody>
+</table>
+{% endblock %}

@@ -1,0 +1,8 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>Add Faculty</h2>
+<form method="post">
+  <label class='small'>First Name</label><input type='text' name='FirstName' required><label class='small'>Last Name</label><input type='text' name='LastName' required><label class='small'>Email</label><input type='email' name='Email' required><label class='small'>Phone</label><input type='text' name='Phone' required><label class='small'>Department</label><select name='DepartmentID'>{% for o in options['DepartmentID'] %}<option value='{{ o[0] }}'>{{ o[1] }}</option>{% endfor %}</select><label class='small'>Designation</label><input type='text' name='Designation' required><label class='small'>Join Date</label><input type='date' name='JoinDate' required><label class='small'>Salary</label><input type='number' name='Salary' required>
+  <div><button type="submit">Save</button></div>
+</form>
+{% endblock %}

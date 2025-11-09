@@ -1,0 +1,8 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>Add Leave Request</h2>
+<form method="post">
+  <label class='small'>Faculty</label><select name='FacultyID'>{% for o in options['FacultyID'] %}<option value='{{ o[0] }}'>{{ o[1] }}</option>{% endfor %}</select><label class='small'>Leave Type</label><input type='text' name='LeaveType' required><label class='small'>From Date</label><input type='date' name='FromDate' required><label class='small'>To Date</label><input type='date' name='ToDate' required><label class='small'>Reason</label><input type='text' name='Reason' required><label class='small'>Status</label><input type='text' name='Status' required><label class='small'>Applied On (YYYY-MM-DD HH:MM:SS)</label><input type='text' name='AppliedOn' required><label class='small'>Approved By</label><input type='text' name='ApprovedBy' required><label class='small'>Approval Date</label><input type='date' name='ApprovalDate' required>
+  <div><button type="submit">Save</button></div>
+</form>
+{% endblock %}
