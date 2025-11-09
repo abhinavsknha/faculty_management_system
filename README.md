@@ -12,5 +12,4 @@ Open http://127.0.0.1:5000 and click "Seed Sample Data".
 - Entities: Department, Faculty, Course, Subject, Classroom, CourseRoom, Student, StudentEnrollment, Teaches, LeaveRequest, Attendance
 - Create + list for all key tables
 - Reports: teaching load, attendance percent, students per course, faculty leave history
-- Schema mirrors the BCNF/DDL from the case-study
-
+- Schema mirrors the BCNF/DDL
